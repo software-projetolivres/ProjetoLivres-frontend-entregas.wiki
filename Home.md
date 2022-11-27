@@ -6,4 +6,4 @@ Conforme descrição do site oficial **[Livres Baixada Santista](https://livresb
 
 A rede funciona em Santos e também em Campinas, no interior do estado de São Paulo.
 
-Neste repositório encontra-se toda a documentação da aplicação desenvolvida para a gestão de entrega dos ecobikers.
+O repositório contendo toda a documentação encontra-se neste [link](https://github.com/software-projetolivres/documenta-o-papyrus/wiki).
